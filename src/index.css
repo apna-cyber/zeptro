@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+/* clerk user button adjust
+
+.cl-avatarBox{
+    width:3rem;
+    height:3rem;
+}*/
+
+/*for slide the image*/
+
+.arrow{
+    height:30px;
+    width:50px ;
+    z-index:3;
+}
+
+/* input color*/
+input{
+    background-color: #ffffff;
+    accent-color: red;
+    border:1px solid #ccc;
+    color:#333
+}
+    
